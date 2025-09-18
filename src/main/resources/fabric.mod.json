@@ -1,0 +1,20 @@
+{"schemaVersion": 1,
+  "id": "crystaloptimizer",
+  "version": "1.0.0",
+  "name": "LiuKang´s Crystal Optimizer",
+  "description": "Mod base para optimizar cristales en Minecraft 1.21 (Fabric).",
+  "authors": [
+    "playboicarty666-design"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.liukang.crystaloptimizer.CrystalOptimizerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.21"
+  } }
